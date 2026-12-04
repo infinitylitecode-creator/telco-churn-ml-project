@@ -1,7 +1,22 @@
-__pycache__/
-*.py[cod]
+# Entornos virtuales
 .venv/
 venv/
+env/
+ENV/
+
+# Caché de Python y pruebas
+__pycache__/
+*.py[cod]
+*$py.class
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Datos procesados temporales (opcional si solo versionas data/raw/)
+data/processed/*.csv
+
+# Entornos de desarrollo y sistema operativo
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
